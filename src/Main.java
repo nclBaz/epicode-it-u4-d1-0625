@@ -1,4 +1,5 @@
 import java.util.Arrays;
+import java.util.Scanner;
 
 public class Main {
 	public static void main(String[] args) { // ma -> autocomplete mi genera tutto il metodo
@@ -66,5 +67,40 @@ public class Main {
 		System.out.println(seasons2); // <--------- Non è la maniera corretta per stampare gli array
 		System.out.println(Arrays.toString(seasons2)); // <--------------- Questa lo è
 
+
+		System.out.println("****************************** METHODS **********************************************");
+		int result = sum(2, 2);
+		System.out.println(result);
+
+		printSum(2, 2);
+
+
+		System.out.println("****************************** SCANNER ************************************************");
+		Scanner scanner = new Scanner(System.in);
+
+		System.out.println("Ciao Utente, forniscimi il tuo nome");
+		String name = scanner.nextLine(); // <-- Si ferma ad aspettare che l'utente inserisca il proprio nome e prema invio
+
+		System.out.println("Ciao " + name);
+
+		System.out.println("Ora inserisci il primo numero ");
+		int n1 = Integer.parseInt(scanner.nextLine()); // Integer.parseInt() converte testo in numeri interi
+
+		System.out.println("Ora inserisci il secondo numero ");
+		int n2 = Integer.parseInt(scanner.nextLine());
+
+		printSum(n1, n2);
+
 	}
+
+
+	static int sum(int num1, int num2) {
+		int r = num1 + num2;
+		return r;
+	}
+
+	static void printSum(int num1, int num2) {
+		System.out.println("La somma è: " + (num1 + num2));
+	}
+
 }
